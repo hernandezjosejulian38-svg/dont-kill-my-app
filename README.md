@@ -1,4 +1,4 @@
-# Android vendors, don't kill my app!
+seguimiento a la cabeza  98%💀 free fire maxAndroid vendors, don't kill my app!
 
 ### [dontkillmyapp.com](https://dontkillmyapp.com)
 
